@@ -60,11 +60,6 @@ graph TB
             JSUtils[src/utils/<br/>- validation.ts<br/>- json-path.ts]
         end
 
-        subgraph "Documentation"
-            DocsArch[docs/architecture/<br/>- README.md<br/>- high-level-architecture.md<br/>- domain-model.md<br/>- data-flow.md<br/>- module-structure.md]
-            DocsAPI[docs/api/<br/>- rust-api.md<br/>- js-client-api.md]
-            DocsExamples[docs/examples/<br/>- getting-started.md<br/>- integration-guide.md]
-        end
     end
 
     %% Dependencies (Clean Architecture)
